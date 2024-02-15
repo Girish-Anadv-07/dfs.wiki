@@ -1,7 +1,7 @@
 [Projects](..)
 
 * [Segmentation]
-  * [hi](Segmentation/hi.md)
+  * [hi](hi.md)
 
 * [none]
-  * [m](none/m.md)
+  * [m](m.md)
