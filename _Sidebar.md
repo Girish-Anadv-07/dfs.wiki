@@ -1,4 +1,4 @@
-[Projects](..)
+[Home](..)
 
 * [Segmentation]
   * [hi](hi.md)
