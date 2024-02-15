@@ -2,8 +2,8 @@
 
 ***
 
-* [Segmentation]
+* Segmentation
   * [hi](hi)
 
-* [none]
+* none
   * [m](m)
