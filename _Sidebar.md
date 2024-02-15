@@ -1,7 +1,7 @@
 [Home](..)
 
 * [Segmentation]
-  * [hi](hi.md)
+  * [hi](hi)
 
 * [none]
-  * [m](m.md)
+  * [m](m)
