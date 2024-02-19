@@ -3,6 +3,6 @@
 ***
 
 * Segmentation
-	* [hi.md](hi.md)
+	* [hi.md](hi)
 * none
-	* [m.md](m.md)
+	* [m.md](m)
