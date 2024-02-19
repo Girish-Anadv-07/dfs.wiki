@@ -1,6 +1,10 @@
 # **Projects**
 
 * ## **Segmentation**
-	* ### [hi](hi)
-* ## **none**
-	* ### [m](m)
+	* ### [Project1](hi)
+        * ### [Project2](hi)
+        * ### [Project3](hi)
+* ## **Generation**
+	* ### [Project1](m)
+        * ### [Project2](hi)
+        * ### [Project3](hi)
