@@ -1,8 +1,6 @@
-**# Projects**
+# **Projects**
 
-***
-
-* **Segmentation**
-	* [hi](hi)
-* **none**
-	* [m](m)
+* ## **Segmentation**
+	* [### hi](hi)
+* ## **none**
+	* [### m](m)
