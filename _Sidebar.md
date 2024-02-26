@@ -3,6 +3,6 @@
 ***
 
 * ## **Segmentation**
-	* ### [hi hiae](./hi hiae)
+	* ### [hi hiae](hi_hiae)
 * ## **none**
 	* ### [m](m)
